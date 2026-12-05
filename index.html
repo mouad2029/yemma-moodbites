@@ -81,7 +81,7 @@ body{background:#f1e9e0}
 .bite-comfort img{width:155px}.bite-glow img{width:160px}.bite-boost img{width:170px}.bite-zen img{width:165px}
 .banner-caption{position:absolute;right:27%;bottom:7%;font:italic 15px Georgia,serif;line-height:1.4;color:#8c7867;text-align:center;transform:rotate(-8deg)}
 .scroll-cue{position:absolute;bottom:25px;left:10vw;text-decoration:none;color:#928477;font-size:8px;letter-spacing:2px;display:flex;align-items:center;gap:10px}.scroll-cue span{height:30px;width:1px;background:#a99787;animation:scrollPulse 1.8s ease-in-out infinite}
-.ticker{overflow:hidden;background:#6c755e;color:#f8f2e9;padding:13px 0;white-space:nowrap}.ticker-track{display:flex;align-items:center;justify-content:space-around;gap:42px;min-width:max-content;animation:tickerMove 28s linear infinite;font-size:9px;letter-spacing:3px}.ticker-track b{font-size:14px;font-weight:400;color:#d7c7ae}
+.ticker{overflow:hidden;background:#6c755e;color:#f8f2e9;padding:13px 0;white-space:nowrap}.ticker-track{display:flex;width:max-content;animation:tickerMove 26s linear infinite;font-size:9px;letter-spacing:3px}.ticker-group{display:flex;align-items:center;gap:42px;padding-right:42px;white-space:nowrap}.ticker-track b{font-size:14px;font-weight:400;color:#d7c7ae}
 .section{padding-top:92px;padding-bottom:92px}.section-head h2{font-size:clamp(34px,4vw,48px)}.section-head .eyebrow{letter-spacing:3px}
 .product{border:1px solid #dfd4c9;background:#faf6f0;min-height:400px;padding-top:28px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s}.product:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform .4s}.product:hover:before{transform:scaleY(1)}
 .product.boost{--accent:#778364}.product.glow{--accent:#b86e80}.product.comfort{--accent:#987263}.product.zen{--accent:#b2925e}
@@ -94,9 +94,9 @@ body{background:#f1e9e0}
 @keyframes riseIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 @keyframes orbitSpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
 @keyframes scrollPulse{0%,100%{transform:scaleY(.55);transform-origin:top;opacity:.5}50%{transform:scaleY(1);transform-origin:top;opacity:1}}
-@keyframes tickerMove{to{transform:translateX(-25%)}}
+@keyframes tickerMove{to{transform:translateX(-50%)}}
 @keyframes detailIn{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
-@media(max-width:850px){.hero-banner{grid-template-columns:1fr;min-height:auto;padding-top:65px;padding-bottom:75px}.hero-copy{text-align:center;padding:0}.hero-kicker{justify-content:center}.hero-banner p{margin-left:auto;margin-right:auto}.hero-footnote{margin-top:25px}.banner-stage{height:430px;margin-top:20px}.orbit-one{width:330px;height:330px}.orbit-two{width:250px;height:250px}.bite-comfort{left:4%;top:0}.bite-glow{right:3%;top:0}.bite-boost{left:4%;bottom:0}.bite-zen{right:3%;bottom:0}.scroll-cue{left:7vw}.ticker-track{gap:25px}}
+@media(max-width:850px){.hero-banner{grid-template-columns:1fr;min-height:auto;padding-top:65px;padding-bottom:75px}.hero-copy{text-align:center;padding:0}.hero-kicker{justify-content:center}.hero-banner p{margin-left:auto;margin-right:auto}.hero-footnote{margin-top:25px}.banner-stage{height:430px;margin-top:20px}.orbit-one{width:330px;height:330px}.orbit-two{width:250px;height:250px}.bite-comfort{left:4%;top:0}.bite-glow{right:3%;top:0}.bite-boost{left:4%;bottom:0}.bite-zen{right:3%;bottom:0}.scroll-cue{left:7vw}.ticker-group{gap:25px;padding-right:25px}}
 @media(max-width:520px){.hero-banner{padding:48px 6vw 70px}.hero-banner h1{font-size:58px}.banner-stage{height:350px}.orbit-one{width:270px;height:270px}.orbit-two{width:205px;height:205px}.floating-bite img,.bite-comfort img,.bite-glow img,.bite-boost img,.bite-zen img{width:112px;height:112px}.bite-comfort{left:0;top:5%}.bite-glow{right:0;top:5%}.bite-boost{left:0;bottom:0}.bite-zen{right:0;bottom:0}.floating-bite span{font-size:10px}.banner-stamp{width:90px;height:90px;font-size:10px}.banner-caption{right:28%;bottom:4%;font-size:12px}.section{padding:65px 5vw}.products{gap:10px}.product{min-height:340px}.manifesto:before,.manifesto:after{font-size:55px}.nav{gap:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
@@ -127,7 +127,7 @@ body{background:#f1e9e0}
 </div>
 <a class="scroll-cue" href="#collection"><span></span> SCROLL TO DISCOVER</a>
 </section>
-<div aria-label="YEMMA MoodBites" class="ticker"><div class="ticker-track"><span>GOOD MOOD, GOOD FOOD</span><b>✳</b><span>4 MOODS · 4 BITES</span><b>✳</b><span>MADE FOR YOUR MOMENT</span><b>✳</b><span>GOOD MOOD, GOOD FOOD</span><b>✳</b><span>4 MOODS · 4 BITES</span><b>✳</b></div></div>
+<div aria-label="YEMMA MoodBites" class="ticker"><div class="ticker-track"><div class="ticker-group"><span>GOOD MOOD, GOOD FOOD</span><b>✳</b><span>4 MOODS · 4 BITES</span><b>✳</b><span>MADE FOR YOUR MOMENT</span><b>✳</b></div><div aria-hidden="true" class="ticker-group"><span>GOOD MOOD, GOOD FOOD</span><b>✳</b><span>4 MOODS · 4 BITES</span><b>✳</b><span>MADE FOR YOUR MOMENT</span><b>✳</b></div></div></div>
 <section class="section" id="collection">
 <div class="section-head"><div><div class="eyebrow">La collection MoodBites</div><h2>Choisissez votre mood</h2></div><p>Chaque bouchée a sa personnalité, sa recette et son univers. Cliquez sur un produit pour en découvrir les ingrédients.</p></div>
 <div class="products">
